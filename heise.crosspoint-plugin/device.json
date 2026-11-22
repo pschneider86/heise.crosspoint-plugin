@@ -1,0 +1,50 @@
+{
+  "title": "heise online",
+  "description": "Aktuelle heise online Nachrichten werbefrei als Markdown lesen.",
+  "author": "Patrick Schneider",
+  "version": "1.0.1",
+  "browse": {
+    "format": "json",
+    "url": "https://feed2json.org/convert?url=https://www.heise.de/rss/heise-top-atom.xml",
+    "items": "items",
+    "fields": {
+      "title": "title",
+      "author": "author.name",
+      "id": "guid",
+      "url": "url"
+    },
+    "lists": [
+      {
+        "title": "Top-News",
+        "url": "https://feed2json.org/convert?url=https://www.heise.de/rss/heise-top-atom.xml"
+      },
+      {
+        "title": "Alle News",
+        "url": "https://feed2json.org/convert?url=https://www.heise.de/rss/heise-atom.xml"
+      },
+      {
+        "title": "Security",
+        "url": "https://feed2json.org/convert?url=https://www.heise.de/security/rss/news-atom.xml"
+      },
+      {
+        "title": "c't Magazin",
+        "url": "https://feed2json.org/convert?url=https://www.heise.de/ct/rss/artikel-atom.xml"
+      },
+      {
+        "title": "iX Magazin",
+        "url": "https://feed2json.org/convert?url=https://www.heise.de/ix/rss/news-atom.xml"
+      }
+    ]
+  },
+  "download": {
+    "url": "https://r.jina.ai/{url}",
+    "method": "GET",
+    "headers": {
+      "X-Return-Format": "markdown",
+      "X-Target-Selector": "article#meldung, article.article-layout, article",
+      "X-Remove-Selector": ".curtain, .ad, [class*='ad-'], [class*='ad--'], [data-component], .ho-text, .article-footer, .article-sidebar, .article-newsletter-subscription, .article-sharing, .a-article-header__service, .a-article-header__alert, a[href*='shop.heise.de'], a[href*='newsletter'], footer, nav, aside"
+    },
+    "dest_dir": "/Heise News",
+    "filename": "{title}.md"
+  }
+}
