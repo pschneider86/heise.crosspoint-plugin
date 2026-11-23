@@ -4,3 +4,7 @@ Thumbs.db
 *~
 .idea/
 .vscode/
+
+# Local server scripts (not part of the reader plugin)
+server/
+
