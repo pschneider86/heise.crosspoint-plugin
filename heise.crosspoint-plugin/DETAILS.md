@@ -12,4 +12,4 @@ Artikel, die hinter der heise+-Bezahlschranke liegen, sind in der Liste bereits 
 
 ## Datenschutz & Dienste
 
-Die Artikellisten werden live über das offene Gateway `feed2json.org` aus den offiziellen Heise-Atom-Feeds bezogen. Beim Herunterladen eines Artikels wird dessen Webadresse an den Readability-Dienst Jina Reader (`r.jina.ai`) übermittelt, um den reinen Artikeltext zu extrahieren.
+Die Artikellisten werden live über das Gateway auf `digitalpatrick.de` aus den offiziellen Heise-Atom-Feeds bezogen. Beim Herunterladen eines Artikels wird dessen Webadresse an den Readability-Dienst Jina Reader (`r.jina.ai`) übermittelt, um den reinen Artikeltext zu extrahieren.

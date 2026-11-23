@@ -60,7 +60,7 @@ reader-plugin/
 
 ## Datenschutz & verwendete Dienste
 
-* **Artikellisten:** Werden über den offenen Gateway-Dienst `feed2json.org` aus den offiziellen Heise-Atom-Feeds (`heise.de/rss/...`) bezogen.
+* **Artikellisten:** Werden über das eigene Gateway auf `digitalpatrick.de` aus den offiziellen Heise-Atom-Feeds (`heise.de/rss/...`) bezogen und für 5 Minuten zwischengespeichert.
 * **Artikel-Volltext:** Beim Tippen auf einen Artikel wird die Artikel-URL an `r.jina.ai` gesendet. Der Dienst parst das HTML, entfernt Navigations- und Werbeelemente und liefert sauberes Markdown zurück.
 
 ---

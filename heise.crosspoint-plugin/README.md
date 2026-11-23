@@ -12,7 +12,7 @@ Bedienung
 
 Wichtige Hinweise
 - Kein Account, kein API-Key, kein eigener Server erforderlich.
-- Artikel-Listen werden ueber feed2json.org aus den Heise-Feeds bezogen.
+- Artikel-Listen werden ueber das eigene Gateway (digitalpatrick.de) aus den Heise-Feeds bezogen.
 - Artikel-Texte werden ueber den Jina Reader Dienst (r.jina.ai) aufbereitet
   und von Werbung, Menues und Tracking befreit.
 - Paywall (heise+): Artikel mit Paywall sind im Titel mit "heise+ |"

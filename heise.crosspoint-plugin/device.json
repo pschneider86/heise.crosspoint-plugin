@@ -2,10 +2,10 @@
   "title": "heise online",
   "description": "Aktuelle heise online Nachrichten werbefrei als Markdown lesen.",
   "author": "Patrick Schneider",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "browse": {
     "format": "json",
-    "url": "https://feed2json.org/convert?url=https://www.heise.de/rss/heise-top-atom.xml",
+    "url": "https://digitalpatrick.de/tools/feed.php?feed=top",
     "items": "items",
     "fields": {
       "title": "title",
@@ -16,23 +16,23 @@
     "lists": [
       {
         "title": "Top-News",
-        "url": "https://feed2json.org/convert?url=https://www.heise.de/rss/heise-top-atom.xml"
+        "url": "https://digitalpatrick.de/tools/feed.php?feed=top"
       },
       {
         "title": "Alle News",
-        "url": "https://feed2json.org/convert?url=https://www.heise.de/rss/heise-atom.xml"
+        "url": "https://digitalpatrick.de/tools/feed.php?feed=all"
       },
       {
         "title": "Security",
-        "url": "https://feed2json.org/convert?url=https://www.heise.de/security/rss/news-atom.xml"
+        "url": "https://digitalpatrick.de/tools/feed.php?feed=security"
       },
       {
         "title": "c't Magazin",
-        "url": "https://feed2json.org/convert?url=https://www.heise.de/ct/rss/artikel-atom.xml"
+        "url": "https://digitalpatrick.de/tools/feed.php?feed=ct"
       },
       {
         "title": "iX Magazin",
-        "url": "https://feed2json.org/convert?url=https://www.heise.de/ix/rss/news-atom.xml"
+        "url": "https://digitalpatrick.de/tools/feed.php?feed=ix"
       }
     ]
   },

@@ -3,7 +3,7 @@
   "title": "heise online",
   "description": "Aktuelle heise online Nachrichten werbefrei als Markdown lesen.",
   "author": "Patrick Schneider",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "files": [
     "manifest.json",
     "device.json",
