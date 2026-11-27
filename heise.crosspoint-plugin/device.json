@@ -2,7 +2,7 @@
   "title": "heise online",
   "description": "Aktuelle heise online Nachrichten werbefrei als Markdown lesen.",
   "author": "Patrick Schneider",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "browse": {
     "format": "json",
     "url": "https://digitalpatrick.de/tools/feed.php?feed=top",
@@ -41,6 +41,7 @@
     "method": "GET",
     "headers": {
       "X-Return-Format": "markdown",
+      "X-Retain-Links": "text",
       "X-Target-Selector": "article#meldung, article.article-layout, article",
       "X-Remove-Selector": ".curtain, .ad, [class*='ad-'], [class*='ad--'], [data-component], .ho-text, .article-footer, .article-sidebar, .article-newsletter-subscription, .article-sharing, .a-article-header__service, .a-article-header__alert, a[href*='shop.heise.de'], a[href*='newsletter'], footer, nav, aside"
     },
