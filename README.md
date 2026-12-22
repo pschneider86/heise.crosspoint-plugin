@@ -8,7 +8,7 @@ Artikel werden ohne Werbung, Tracker oder störende Navigationselemente als saub
 
 ## Features
 
-* **Kein Server / Zero Setup:** Keine eigene Infrastruktur, keine Cloudflare Worker, kein Login, keine API-Schlüssel erforderlich.
+* **Zero Setup für Nutzer:** Kein Login, kein API-Schlüssel und kein eigener Server nötig – die Artikellisten werden fertig über das öffentliche Gateway `digitalpatrick.de` bezogen.
 * **On-Reader Katalog (`device.json`):** Direktes Stöbern und Herunterladen auf dem E-Ink-Bildschirm.
 * **Formatierte Markdown-Texte:** Überschriften, Hervorhebungen und Absätze bleiben erhalten und werden vom CrossPoint-Reader nativ gerendert.
 * **Werbe- & Boilerplate-Filter:** Automatische Extraktion des eigentlichen Artikelinhalts via Jina Reader (`r.jina.ai`).
@@ -38,7 +38,7 @@ Artikel werden ohne Werbung, Tracker oder störende Navigationselemente als saub
 
 Sobald dieses Repository auf GitHub veröffentlicht ist:
 1. Setze das GitHub-Repository-Topic: `crosspoint-plugin`
-2. Erstelle ein GitHub-Release mit dem Tag `v1.0.0` (matching `manifest.json -> version`).
+2. Erstelle ein GitHub-Release mit dem Tag `v1.0.4` (passend zu `manifest.json -> version` und `device.json -> version`).
 3. Der Plugin-Hub-Crawler entdeckt das Repository automatisch und nimmt es in den Community-Katalog auf.
 
 ---
@@ -48,6 +48,7 @@ Sobald dieses Repository auf GitHub veröffentlicht ist:
 ```text
 reader-plugin/
 ├── README.md                      # Diese Entwickler-Dokumentation
+├── LICENSE                        # MIT-Lizenz
 ├── .gitignore
 └── heise.crosspoint-plugin/       # Der installierbare CrossPoint-Payload
     ├── manifest.json              # Metadaten & Dateiliste für CrossPoint
